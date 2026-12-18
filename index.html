@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jusang Oh</title>
+  <meta name="description" content="Jusang Oh, a master's student at Seoul National University working on multimodal AI and 3D spatial reasoning.">
+  <meta name="theme-color" content="#ffffff">
+  <link rel="canonical" href="https://ever2after.github.io/">
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      line-height: 1.6;
+      color: #222;
+      background: #fff;
+    }
+
+    body {
+      max-width: 44rem;
+      margin: 0 auto;
+      padding: clamp(2rem, 6vw, 4rem) 1.25rem 3rem;
+    }
+
+    h1, h2, h3, p { margin: 0; }
+    h1 { font-size: 2rem; line-height: 1.2; }
+    h2 { font-size: 1.25rem; margin-bottom: 1rem; }
+    h3 { font-size: 1rem; font-weight: 650; line-height: 1.45; }
+
+    a { color: #174d89; text-underline-offset: .16em; }
+    a:hover { color: #102f52; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+    header p { margin-top: .65rem; }
+    .name-ko { color: #555; font-size: 1rem; font-weight: 400; white-space: nowrap; }
+    .links { display: flex; flex-wrap: wrap; gap: .25rem 1rem; }
+    .profile-links { margin-top: .8rem; }
+
+    section { margin-top: 2rem; padding-top: 1.1rem; border-top: 1px solid #ddd; }
+    .papers { list-style: none; margin: 0; padding: 0; }
+    .papers li + li { margin-top: 1.2rem; }
+    .paper-details { margin-top: .2rem; font-size: .9rem; color: #555; }
+    .paper-summary { margin-top: .25rem; font-size: .9rem; }
+    .paper-links { margin-top: .25rem; font-size: .9rem; }
+    .education-item + .education-item { margin-top: .65rem; }
+    .date { display: block; color: #555; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Jusang Oh <span class="name-ko" lang="ko">오주상</span></h1>
+    <p><a href="https://aidas.snu.ac.kr/">AIDAS Lab</a>, Seoul National University</p>
+    <p>I’m a master’s student in artificial intelligence. I study how multimodal models reason about the visual world, with a focus on 3D spatial reasoning across viewpoints.</p>
+    <nav class="links profile-links" aria-label="Profile links">
+      <a href="mailto:dhwntkd412@snu.ac.kr">Email</a>
+      <a href="https://scholar.google.com/citations?user=ArVgZh8AAAAJ">Google Scholar</a>
+      <a href="https://github.com/Ever2after">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="publications" aria-labelledby="publications-heading">
+      <h2 id="publications-heading">Selected publications</h2>
+      <ul class="papers" role="list">
+        <li>
+          <h3><a href="https://openreview.net/forum?id=dXeFNNkHfm">DM3SR: Benchmarking Deep Multi-View 3D Spatial Reasoning</a></h3>
+          <p class="paper-details"><strong>Jusang Oh</strong>, Jihwan Hong, Jaeyoung Do · ICLR 2027</p>
+          <p class="paper-summary">A benchmark for testing how vision–language models reason about 3D spaces from multiple viewpoints.</p>
+        </li>
+        <li>
+          <h3><a href="https://arxiv.org/abs/2609.13053">Dynin-Robotics: Omnimodal Unified Diffusion Vision-Language-Action Model</a></h3>
+          <p class="paper-details">Hoeun Lee, Jaeik Kim, <strong>Jusang Oh</strong>, Jinhyeok Kim, Geon Choi, Hyeonggeun Kim, Jaeyoung Do · NeurIPS 2026</p>
+          <p class="links paper-links"><a href="https://dynin.ai/robotics/">Project</a></p>
+        </li>
+        <li>
+          <h3><a href="https://proceedings.mlr.press/v306/kim26r.html">VALUEFLOW: Toward Pluralistic and Steerable Value-based Alignment in Large Language Models</a></h3>
+          <p class="paper-details">Woojin Kim, Sieun Hyeon, <strong>Jusang Oh</strong>, Jaeyoung Do · ICML 2026</p>
+        </li>
+        <li>
+          <h3><a href="https://aclanthology.org/2026.findings-acl.1672/">MATA: Multi-Agent Framework for Reliable and Flexible Table Question Answering</a></h3>
+          <p class="paper-details">Sieun Hyeon, <strong>Jusang Oh</strong>, Sunghwan Steve Cho, Jaeyoung Do · Findings of ACL 2026</p>
+          <p class="links paper-links"><a href="https://github.com/AIDASLab/MATA">Code</a></p>
+        </li>
+        <li>
+          <h3><a href="https://aclanthology.org/2024.findings-emnlp.889/">Towards Efficient Visual-Language Alignment of the Q-Former for Visual Reasoning Tasks</a></h3>
+          <p class="paper-details">Sungkyung Kim, Adam Lee, Junyoung Park, Andrew Chung, <strong>Jusang Oh</strong>, Jay-Yoon Lee · Findings of EMNLP 2024</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="education" aria-labelledby="education-heading">
+      <h2 id="education-heading">Education</h2>
+      <p class="education-item">
+        <strong>Seoul National University</strong> · M.S. student in Artificial Intelligence
+        <span class="date">2025–present</span>
+      </p>
+      <p class="education-item">
+        <strong>Seoul National University</strong> · B.S. in Electrical and Computer Engineering
+        <span class="date">2019–2025</span>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
