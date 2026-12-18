@@ -61,7 +61,7 @@
     }
     .papers li + li { margin-top: 1.2rem; }
     .paper-meta {
-      margin-bottom: .2rem;
+      margin-top: .15rem;
       font-size: .92rem;
     }
     .thumbnail {
@@ -75,6 +75,8 @@
       border-radius: .2rem;
     }
     .paper-details { margin-top: .2rem; font-size: .9rem; color: #555; }
+    .paper-details sup { line-height: 0; }
+    .author-legend { margin-top: 1rem; font-size: .85rem; color: #555; }
     .paper-summary { margin-top: .25rem; font-size: .9rem; }
     .paper-links { margin-top: .25rem; font-size: .9rem; }
     .education-item + .education-item { margin-top: .65rem; }
@@ -118,9 +120,9 @@
       <ul class="papers" role="list">
         <li>
           <div>
-            <p class="paper-meta"><strong>ICLR 2027</strong></p>
             <h3><a href="https://openreview.net/forum?id=dXeFNNkHfm">DM3SR: Benchmarking Deep Multi-View 3D Spatial Reasoning</a></h3>
-            <p class="paper-details"><strong>Jusang Oh</strong>, Jihwan Hong, Jaeyoung Do</p>
+            <p class="paper-details"><strong>Jusang Oh</strong><sup title="First author">*</sup>, Jihwan Hong, Jaeyoung Do<sup title="Corresponding author">†</sup></p>
+            <p class="paper-meta"><strong>ICLR 2027</strong></p>
             <p class="paper-summary">A benchmark for testing how vision–language models reason about 3D spaces from multiple viewpoints.</p>
           </div>
           <!-- Scene render from https://huggingface.co/datasets/Ever2after/DM3SR. -->
@@ -128,39 +130,40 @@
         </li>
         <li>
           <div>
-            <p class="paper-meta"><strong>NeurIPS 2026</strong></p>
             <h3><a href="https://arxiv.org/abs/2609.13053">Dynin-Robotics: Omnimodal Unified Diffusion Vision-Language-Action Model</a></h3>
-            <p class="paper-details">Hoeun Lee, Jaeik Kim, <strong>Jusang Oh</strong>, Jinhyeok Kim, Geon Choi, Hyeonggeun Kim, Jaeyoung Do</p>
+            <p class="paper-details">Hoeun Lee<sup title="First author">*</sup>, Jaeik Kim, <strong>Jusang Oh</strong>, Jinhyeok Kim, Geon Choi, Hyeonggeun Kim, Jaeyoung Do<sup title="Corresponding author">†</sup></p>
+            <p class="paper-meta"><strong>NeurIPS 2026</strong></p>
             <p class="links paper-links"><a href="https://dynin.ai/robotics/">Project</a></p>
           </div>
-          <img class="thumbnail" src="assets/dynin.webp" width="480" height="360" alt="Robotic arm manipulating an object in a Dynin-Robotics example">
+          <img class="thumbnail" src="assets/dynin.webp" width="480" height="360" alt="Architecture of the Dynin-Robotics omnimodal diffusion model">
         </li>
         <li>
           <div>
-            <p class="paper-meta"><strong>ICML 2026</strong></p>
             <h3><a href="https://proceedings.mlr.press/v306/kim26r.html">VALUEFLOW: Toward Pluralistic and Steerable Value-based Alignment in Large Language Models</a></h3>
-            <p class="paper-details">Woojin Kim, Sieun Hyeon, <strong>Jusang Oh</strong>, Jaeyoung Do</p>
+            <p class="paper-details">Woojin Kim<sup title="First author">*</sup>, Sieun Hyeon, <strong>Jusang Oh</strong>, Jaeyoung Do<sup title="Corresponding author">†</sup></p>
+            <p class="paper-meta"><strong>ICML 2026</strong></p>
           </div>
           <img class="thumbnail" src="assets/valueflow.webp" width="480" height="360" alt="Overview of the VALUEFLOW alignment framework" loading="lazy">
         </li>
         <li>
           <div>
-            <p class="paper-meta"><strong>Findings of ACL 2026</strong></p>
             <h3><a href="https://aclanthology.org/2026.findings-acl.1672/">MATA: Multi-Agent Framework for Reliable and Flexible Table Question Answering</a></h3>
-            <p class="paper-details">Sieun Hyeon, <strong>Jusang Oh</strong>, Sunghwan Steve Cho, Jaeyoung Do</p>
+            <p class="paper-details">Sieun Hyeon<sup title="First author">*</sup>, <strong>Jusang Oh</strong>, Sunghwan Steve Cho, Jaeyoung Do<sup title="Corresponding author">†</sup></p>
+            <p class="paper-meta"><strong>Findings of ACL 2026</strong></p>
             <p class="links paper-links"><a href="https://github.com/AIDASLab/MATA">Code</a></p>
           </div>
           <img class="thumbnail" src="assets/mata.webp" width="480" height="360" alt="Overview of the MATA multi-agent framework" loading="lazy">
         </li>
         <li>
           <div>
-            <p class="paper-meta"><strong>Findings of EMNLP 2024</strong></p>
             <h3><a href="https://aclanthology.org/2024.findings-emnlp.889/">Towards Efficient Visual-Language Alignment of the Q-Former for Visual Reasoning Tasks</a></h3>
-            <p class="paper-details">Sungkyung Kim, Adam Lee, Junyoung Park, Andrew Chung, <strong>Jusang Oh</strong>, Jay-Yoon Lee</p>
+            <p class="paper-details">Sungkyung Kim<sup title="Co-first author">*</sup>, Adam Lee<sup title="Co-first author">*</sup>, Junyoung Park, Andrew Chung, <strong>Jusang Oh</strong>, Jay-Yoon Lee<sup title="Corresponding author">†</sup></p>
+            <p class="paper-meta"><strong>Findings of EMNLP 2024</strong></p>
           </div>
           <img class="thumbnail" src="assets/qformer.webp" width="480" height="360" alt="Diagram of the Q-Former architecture" loading="lazy">
         </li>
       </ul>
+      <p class="author-legend">* First or co-first author · † Corresponding author</p>
     </section>
 
     <section id="education" aria-labelledby="education-heading">
